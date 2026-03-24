@@ -1,0 +1,269 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Our Team | DYPCOEI Incubation Centre</title>
+  <meta name="description" content="Meet our talented team of 80+ student developers, led by industry experts building real-world software solutions.">
+  <meta name="theme-color" content="#0a0a1a">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="icon" type="image/x-icon" href="images/favicon.jfif">
+</head>
+<body>
+  <div class="loader"><div class="loader-spinner"></div></div>
+  <canvas id="particles-canvas"></canvas>
+
+  <!-- Header -->
+  <header class="top-header">
+    <div class="container">
+      <a href="#"><img src="images/college-logo.png" alt="DYPCOEI Logo" class="header-logo"></a>
+      <div class="header-center">
+        <h1 class="header-title">DYPCOEI INCUBATION CENTRE</h1>
+        <p class="header-tagline">Dr. D.Y. Patil College of Engineering &amp; Innovation</p>
+      </div>
+      <a href="#"><img src="images/incubation-logo.png" alt="Incubation Centre Logo" class="header-logo"></a>
+    </div>
+  </header>
+
+  <!-- Navbar -->
+  <nav class="navbar">
+    <div class="container">
+      <ul class="nav-menu" id="nav-menu">
+        <li class="nav-item"><a href="index.html" class="nav-link">Home</a></li>
+        <li class="nav-item">
+          <a href="about.html" class="nav-link has-dropdown">About Us <span class="arrow">▼</span></a>
+          <div class="dropdown-menu">
+            <a href="about.html#our-story" class="dropdown-link"><span class="icon">📖</span> Our Story</a>
+            <a href="about.html#inspiration" class="dropdown-link"><span class="icon">⭐</span> Our Inspiration</a>
+            <a href="about.html#principal" class="dropdown-link"><span class="icon">🎓</span> Principal</a>
+          </div>
+        </li>
+        <li class="nav-item">
+          <a href="services.html" class="nav-link has-dropdown">Services <span class="arrow">▼</span></a>
+          <div class="dropdown-menu">
+            <a href="services.html#web-dev" class="dropdown-link"><span class="icon">🌐</span> Web Development</a>
+            <a href="services.html#app-dev" class="dropdown-link"><span class="icon">📱</span> App Development</a>
+            <a href="services.html#cloud" class="dropdown-link"><span class="icon">☁️</span> Cloud Hosting</a>
+            <a href="services.html#custom" class="dropdown-link"><span class="icon">⚙️</span> Custom Software</a>
+          </div>
+        </li>
+        <li class="nav-item">
+          <a href="projects.html" class="nav-link has-dropdown">Projects <span class="arrow">▼</span></a>
+          <div class="dropdown-menu">
+            <a href="projects.html#portfolio" class="dropdown-link"><span class="icon">🗂️</span> Our Portfolio</a>
+            <a href="projects.html#case-studies" class="dropdown-link"><span class="icon">📊</span> Case Studies</a>
+          </div>
+        </li>
+        <li class="nav-item"><a href="team.html" class="nav-link active">Our Team</a></li>
+        <li class="nav-item"><a href="gallery.html" class="nav-link">Gallery</a></li>
+        <li class="nav-item"><a href="contact.html" class="nav-link">Contact Us</a></li>
+      </ul>
+      <div style="display:flex;align-items:center;gap:12px;">
+        <button class="theme-toggle" id="theme-toggle" aria-label="Toggle theme">🌙</button>
+        <div class="hamburger" id="hamburger"><span></span><span></span><span></span></div>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Page Hero -->
+  <section class="page-hero">
+    <h1>Our Team</h1>
+    <p>Meet the Visionaries Behind Our Innovation</p>
+    <div class="breadcrumb">
+      <a href="index.html">Home</a> <span>/</span> <span>Our Team</span>
+    </div>
+  </section>
+
+  <!-- Team Intro -->
+  <section class="section">
+    <div class="container">
+      <div class="section-header reveal">
+        <div class="section-label">👥 Meet the Team</div>
+        <h2 class="section-title">Passionate Creators & Innovators</h2>
+        <p class="section-subtitle">Strategic thinkers and technical innovators working together to push the boundaries of digital design.</p>
+      </div>
+
+      <!-- Leadership Team -->
+      <div class="team-leadership stagger-children">
+        <!-- CEO / Mentor -->
+        <div class="glass-card team-card reveal" style="grid-column: 1 / -1; max-width: 500px; margin: 0 auto var(--space-3xl);">
+          <div class="team-avatar" style="width: 140px; height: 140px; border-color: var(--primary);">
+            <img src="images/team/swami-panjala.jfif" alt="Mr. Swami Panjala" style="width:100%;height:100%;object-fit:cover;border-radius:50%;">
+          </div>
+          <h3 style="font-size: var(--font-size-2xl);">Mr. Swami Panjala</h3>
+          <p class="team-role" style="font-size: var(--font-size-base);">CEO - Elite Softwares & Head - Incubation Center</p>
+          <p class="team-desc">Software service specialist leading technical innovation and web development strategy. Mentoring 80+ students.</p>
+          <div class="team-links">
+            <a href="https://www.linkedin.com/in/swami-panjala-5aa27665/" target="_blank" class="team-link" title="LinkedIn">in</a>
+          </div>
+        </div>
+
+        <!-- Lead Developers -->
+        <div class="glass-card team-card reveal">
+          <div class="team-avatar">
+            <img src="images/team/siddharth.jpg" alt="Siddharth Bellundagi" style="width:100%;height:100%;object-fit:cover;border-radius:50%;">
+          </div>
+          <h3>Siddharth Bellundagi</h3>
+          <p class="team-role">Lead Developer</p>
+          <p class="team-desc">Full-stack developer specializing in modern web technologies and software architecture.</p>
+          <div class="service-tags" style="justify-content: center; margin-top: var(--space-md);">
+            <span class="tag">React</span>
+            <span class="tag tag-cyan">Node.js</span>
+            <span class="tag tag-pink">TypeScript</span>
+          </div>
+          <div class="team-links">
+            <a href="https://www.linkedin.com/in/siddharth-bellundagi/" target="_blank" class="team-link" title="LinkedIn">in</a>
+            <a href="https://github.com/Siddharth-Bellundagi" target="_blank" class="team-link" title="GitHub">⌨</a>
+            <a href="https://siddharthbellundagi.dypcoeiincubationcentre.com/" target="_blank" class="team-link" title="Portfolio">🌐</a>
+          </div>
+        </div>
+
+        <div class="glass-card team-card reveal">
+          <div class="team-avatar">
+            <img src="images/team/sharvil.jpg" alt="Sharvil Waghmare" style="width:100%;height:100%;object-fit:cover;border-radius:50%;">
+          </div>
+          <h3>Sharvil Waghmare</h3>
+          <p class="team-role">App Developer</p>
+          <p class="team-desc">Mobile app specialist developing cross-platform solutions with Flutter and React Native for seamless experiences.</p>
+          <div class="service-tags" style="justify-content: center; margin-top: var(--space-md);">
+            <span class="tag">Flutter</span>
+            <span class="tag tag-cyan">React Native</span>
+            <span class="tag tag-pink">Dart</span>
+          </div>
+          <div class="team-links">
+            <a href="https://www.linkedin.com/in/sharvilw" target="_blank" class="team-link" title="LinkedIn">in</a>
+            <a href="https://github.com/sharvildw" target="_blank" class="team-link" title="GitHub">⌨</a>
+            <a href="https://sharvil.dypcoeiincubationcentre.com/" target="_blank" class="team-link" title="Portfolio">🌐</a>
+          </div>
+        </div>
+
+        <div class="glass-card team-card reveal">
+          <div class="team-avatar">
+            <img src="images/team/sarthak.jpg" alt="Sarthak Zende" style="width:100%;height:100%;object-fit:cover;border-radius:50%;">
+          </div>
+          <h3>Sarthak Zende</h3>
+          <p class="team-role">Lead Cloud Hosting</p>
+          <p class="team-desc">Infrastructure architect specializing in cloud deployment, server optimization, and DevOps solutions for scalable applications.</p>
+          <div class="service-tags" style="justify-content: center; margin-top: var(--space-md);">
+            <span class="tag">AWS</span>
+            <span class="tag tag-cyan">Docker</span>
+            <span class="tag tag-pink">Linux</span>
+          </div>
+          <div class="team-links">
+            <a href="https://www.linkedin.com/in/sarthak-zende-598488357/" target="_blank" class="team-link" title="LinkedIn">in</a>
+            <a href="https://github.com/ZENDESARTHAKSACHIDANAND9696" target="_blank" class="team-link" title="GitHub">⌨</a>
+            <a href="https://sarthaksachidanandzende8055.netlify.app/" target="_blank" class="team-link" title="Portfolio">🌐</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Stats Bar -->
+  <section class="section" style="background: var(--bg-secondary); padding: var(--space-3xl) 0;">
+    <div class="container">
+      <div class="stats-banner reveal-scale">
+        <div class="stats-grid">
+          <div>
+            <div class="count" data-count="80" data-suffix="+">0+</div>
+            <div class="label">Team Members</div>
+          </div>
+          <div>
+            <div class="count" style="background: var(--gradient-primary); -webkit-background-clip: text; -webkit-text-fill-color: transparent;">100%</div>
+            <div class="label">Remote-First</div>
+          </div>
+          <div>
+            <div class="count" style="background: var(--gradient-primary); -webkit-background-clip: text; -webkit-text-fill-color: transparent;">100%</div>
+            <div class="label">Code Quality</div>
+          </div>
+          <div>
+            <div class="count" style="background: var(--gradient-primary); -webkit-background-clip: text; -webkit-text-fill-color: transparent;">24/7</div>
+            <div class="label">Support</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Student Developers Grid -->
+  <section class="section">
+    <div class="container">
+      <div class="section-header reveal">
+        <div class="section-label">💻 Student Developers</div>
+        <h2 class="section-title">Our Growing Team</h2>
+        <p class="section-subtitle">80+ passionate student developers contributing to real-world projects every day.</p>
+      </div>
+
+      <div style="display: grid; grid-template-columns: repeat(auto-fill, minmax(140px, 1fr)); gap: var(--space-md);" class="stagger-children">
+        <!-- Student placeholders — these would be dynamic in production -->
+        <div class="glass-card reveal" style="text-align: center; padding: var(--space-lg);">
+          <div style="width: 60px; height: 60px; border-radius: 50%; background: linear-gradient(135deg, #6366f1, #06b6d4); margin: 0 auto var(--space-sm); display: flex; align-items: center; justify-content: center; color: white; font-weight: 700;">D1</div>
+          <div style="font-size: var(--font-size-xs); font-weight: 600;">Developer</div>
+          <div style="font-size: 10px; color: var(--text-muted);">Frontend</div>
+        </div>
+        <div class="glass-card reveal" style="text-align: center; padding: var(--space-lg);">
+          <div style="width: 60px; height: 60px; border-radius: 50%; background: linear-gradient(135deg, #f472b6, #ec4899); margin: 0 auto var(--space-sm); display: flex; align-items: center; justify-content: center; color: white; font-weight: 700;">D2</div>
+          <div style="font-size: var(--font-size-xs); font-weight: 600;">Developer</div>
+          <div style="font-size: 10px; color: var(--text-muted);">Backend</div>
+        </div>
+        <div class="glass-card reveal" style="text-align: center; padding: var(--space-lg);">
+          <div style="width: 60px; height: 60px; border-radius: 50%; background: linear-gradient(135deg, #34d399, #10b981); margin: 0 auto var(--space-sm); display: flex; align-items: center; justify-content: center; color: white; font-weight: 700;">D3</div>
+          <div style="font-size: var(--font-size-xs); font-weight: 600;">Developer</div>
+          <div style="font-size: 10px; color: var(--text-muted);">Full Stack</div>
+        </div>
+        <div class="glass-card reveal" style="text-align: center; padding: var(--space-lg);">
+          <div style="width: 60px; height: 60px; border-radius: 50%; background: linear-gradient(135deg, #fbbf24, #f59e0b); margin: 0 auto var(--space-sm); display: flex; align-items: center; justify-content: center; color: white; font-weight: 700;">D4</div>
+          <div style="font-size: var(--font-size-xs); font-weight: 600;">Developer</div>
+          <div style="font-size: 10px; color: var(--text-muted);">Mobile</div>
+        </div>
+        <div class="glass-card reveal" style="text-align: center; padding: var(--space-lg);">
+          <div style="width: 60px; height: 60px; border-radius: 50%; background: linear-gradient(135deg, #a78bfa, #7c3aed); margin: 0 auto var(--space-sm); display: flex; align-items: center; justify-content: center; color: white; font-weight: 700;">D5</div>
+          <div style="font-size: var(--font-size-xs); font-weight: 600;">Developer</div>
+          <div style="font-size: 10px; color: var(--text-muted);">DevOps</div>
+        </div>
+        <div class="glass-card reveal" style="text-align: center; padding: var(--space-lg);">
+          <div style="width: 60px; height: 60px; border-radius: 50%; background: linear-gradient(135deg, #06b6d4, #0ea5e9); margin: 0 auto var(--space-sm); display: flex; align-items: center; justify-content: center; color: white; font-weight: 700;">D6</div>
+          <div style="font-size: var(--font-size-xs); font-weight: 600;">Developer</div>
+          <div style="font-size: 10px; color: var(--text-muted);">UI/UX</div>
+        </div>
+        <div class="glass-card reveal" style="text-align: center; padding: var(--space-lg);">
+          <div style="width: 60px; height: 60px; border-radius: 50%; background: linear-gradient(135deg, #f87171, #ef4444); margin: 0 auto var(--space-sm); display: flex; align-items: center; justify-content: center; color: white; font-weight: 700;">D7</div>
+          <div style="font-size: var(--font-size-xs); font-weight: 600;">Developer</div>
+          <div style="font-size: 10px; color: var(--text-muted);">Testing</div>
+        </div>
+        <!-- "And more" card -->
+        <div class="glass-card reveal" style="text-align: center; padding: var(--space-lg); display: flex; flex-direction: column; align-items: center; justify-content: center;">
+          <div style="font-size: var(--font-size-2xl); font-weight: 800; background: var(--gradient-primary); -webkit-background-clip: text; -webkit-text-fill-color: transparent;">73+</div>
+          <div style="font-size: var(--font-size-xs); color: var(--text-muted); margin-top: 4px;">More Devs</div>
+        </div>
+      </div>
+
+      <div style="text-align: center; margin-top: var(--space-3xl);" class="reveal">
+        <p style="color: var(--text-secondary); margin-bottom: var(--space-lg);">Want to join our team of developers?</p>
+        <a href="contact.html" class="btn btn-primary">Join Us →</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <h3 class="gradient-text" style="font-size: 1.25rem; font-weight: 800;">DYPCOEI Incubation Centre</h3>
+          <p>Student-run software company at DYPCOEI offering full-stack development, apps, cloud hosting and more with unparalleled value.</p>
+          <div class="footer-social"><a href="#">in</a><a href="#">⌨</a><a href="#">📷</a><a href="#">𝕏</a></div>
+        </div>
+        <div class="footer-column"><h4>Services</h4><ul><li><a href="services.html#web-dev">Web Development</a></li><li><a href="services.html#app-dev">App Development</a></li><li><a href="services.html">UI/UX Design</a></li><li><a href="services.html#cloud">Cloud Hosting</a></li></ul></div>
+        <div class="footer-column"><h4>Company</h4><ul><li><a href="about.html">About Us</a></li><li><a href="team.html">Our Team</a></li><li><a href="gallery.html">Gallery</a></li><li><a href="contact.html">Contact</a></li></ul></div>
+        <div class="footer-column"><h4>Portfolio</h4><ul><li><a href="projects.html">Our Work</a></li><li><a href="projects.html#case-studies">Case Studies</a></li><li><a href="index.html#testimonials">Client Reviews</a></li><li><a href="contact.html">Start Project</a></li></ul></div>
+      </div>
+      <div class="footer-bottom"><p>&copy; 2026 DYPCOEI Incubation Centre. All rights reserved. | Crafted with ❤️ by student developers</p></div>
+    </div>
+  </footer>
+
+  <a href="https://wa.me/919096622683" target="_blank" class="whatsapp-btn" aria-label="Chat on WhatsApp">💬</a>
+  <button class="back-to-top" aria-label="Back to top">↑</button>
+  <script src="js/main.js"></script>
+</body>
+</html>

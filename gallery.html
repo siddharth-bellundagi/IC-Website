@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Gallery | DYPCOEI Incubation Centre</title>
+  <meta name="description" content="Explore photos and moments from DYPCOEI Incubation Centre — workshops, hackathons, team events and more.">
+  <meta name="theme-color" content="#0a0a1a">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="icon" type="image/x-icon" href="images/favicon.jfif">
+</head>
+<body>
+  <div class="loader"><div class="loader-spinner"></div></div>
+  <canvas id="particles-canvas"></canvas>
+
+  <!-- Header -->
+  <header class="top-header">
+    <div class="container">
+      <a href="#"><img src="images/college-logo.png" alt="DYPCOEI Logo" class="header-logo"></a>
+      <div class="header-center">
+        <h1 class="header-title">DYPCOEI INCUBATION CENTRE</h1>
+        <p class="header-tagline">Dr. D.Y. Patil College of Engineering &amp; Innovation</p>
+      </div>
+      <a href="#"><img src="images/incubation-logo.png" alt="Incubation Centre Logo" class="header-logo"></a>
+    </div>
+  </header>
+
+  <!-- Navbar -->
+  <nav class="navbar">
+    <div class="container">
+      <ul class="nav-menu" id="nav-menu">
+        <li class="nav-item"><a href="index.html" class="nav-link">Home</a></li>
+        <li class="nav-item"><a href="about.html" class="nav-link has-dropdown">About Us <span class="arrow">▼</span></a>
+          <div class="dropdown-menu">
+            <a href="about.html#our-story" class="dropdown-link"><span class="icon">📖</span> Our Story</a>
+            <a href="about.html#inspiration" class="dropdown-link"><span class="icon">⭐</span> Our Inspiration</a>
+            <a href="about.html#principal" class="dropdown-link"><span class="icon">🎓</span> Principal</a>
+          </div>
+        </li>
+        <li class="nav-item"><a href="services.html" class="nav-link has-dropdown">Services <span class="arrow">▼</span></a>
+          <div class="dropdown-menu">
+            <a href="services.html#web-dev" class="dropdown-link"><span class="icon">🌐</span> Web Development</a>
+            <a href="services.html#app-dev" class="dropdown-link"><span class="icon">📱</span> App Development</a>
+            <a href="services.html#cloud" class="dropdown-link"><span class="icon">☁️</span> Cloud Hosting</a>
+          </div>
+        </li>
+        <li class="nav-item"><a href="projects.html" class="nav-link has-dropdown">Projects <span class="arrow">▼</span></a>
+          <div class="dropdown-menu">
+            <a href="projects.html#portfolio" class="dropdown-link"><span class="icon">🗂️</span> Our Portfolio</a>
+          </div>
+        </li>
+        <li class="nav-item"><a href="team.html" class="nav-link">Our Team</a></li>
+        <li class="nav-item"><a href="gallery.html" class="nav-link active">Gallery</a></li>
+        <li class="nav-item"><a href="contact.html" class="nav-link">Contact Us</a></li>
+      </ul>
+      <div style="display:flex;align-items:center;gap:12px;">
+        <button class="theme-toggle" id="theme-toggle" aria-label="Toggle theme">🌙</button>
+        <div class="hamburger" id="hamburger"><span></span><span></span><span></span></div>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Page Hero -->
+  <section class="page-hero">
+    <h1>Gallery</h1>
+    <p>Moments, Events & Memories</p>
+    <div class="breadcrumb">
+      <a href="index.html">Home</a> <span>/</span> <span>Gallery</span>
+    </div>
+  </section>
+
+  <!-- Gallery Filter -->
+  <section class="section">
+    <div class="container">
+      <div class="section-header reveal">
+        <div class="section-label">📸 Our Moments</div>
+        <h2 class="section-title">Life at the Incubation Centre</h2>
+        <p class="section-subtitle">Workshops, hackathons, team events and the journey of building amazing things together.</p>
+      </div>
+
+      <!-- Filter Buttons -->
+      <div style="display: flex; justify-content: center; gap: var(--space-sm); margin-bottom: var(--space-3xl); flex-wrap: wrap;" class="reveal" id="gallery-filters">
+        <button class="btn btn-primary gallery-filter-btn active" data-filter="all">All</button>
+        <button class="btn btn-secondary gallery-filter-btn" data-filter="events">Events</button>
+        <button class="btn btn-secondary gallery-filter-btn" data-filter="workshops">Workshops</button>
+        <button class="btn btn-secondary gallery-filter-btn" data-filter="team">Team</button>
+        <button class="btn btn-secondary gallery-filter-btn" data-filter="campus">Campus</button>
+      </div>
+
+      <!-- Gallery Grid -->
+      <div class="gallery-grid stagger-children" id="gallery-grid">
+        <div class="gallery-item reveal" data-category="events">
+          <div style="width:100%;height:100%;background:linear-gradient(135deg,#6366f1,#06b6d4);display:flex;align-items:center;justify-content:center;font-size:48px;">🎉</div>
+          <div class="gallery-overlay"><p>Annual Tech Fest Inauguration</p></div>
+        </div>
+        <div class="gallery-item reveal" data-category="workshops">
+          <div style="width:100%;height:100%;background:linear-gradient(135deg,#f472b6,#ec4899);display:flex;align-items:center;justify-content:center;font-size:48px;">💻</div>
+          <div class="gallery-overlay"><p>React Workshop Session</p></div>
+        </div>
+        <div class="gallery-item reveal" data-category="team">
+          <div style="width:100%;height:100%;background:linear-gradient(135deg,#34d399,#10b981);display:flex;align-items:center;justify-content:center;font-size:48px;">👥</div>
+          <div class="gallery-overlay"><p>Team Building Activity</p></div>
+        </div>
+        <div class="gallery-item reveal" data-category="campus">
+          <div style="width:100%;height:100%;background:linear-gradient(135deg,#fbbf24,#f59e0b);display:flex;align-items:center;justify-content:center;font-size:48px;">🏛️</div>
+          <div class="gallery-overlay"><p>DYPCOEI Campus</p></div>
+        </div>
+        <div class="gallery-item reveal" data-category="events">
+          <div style="width:100%;height:100%;background:linear-gradient(135deg,#a78bfa,#7c3aed);display:flex;align-items:center;justify-content:center;font-size:48px;">🏆</div>
+          <div class="gallery-overlay"><p>Hackathon Winners Ceremony</p></div>
+        </div>
+        <div class="gallery-item reveal" data-category="workshops">
+          <div style="width:100%;height:100%;background:linear-gradient(135deg,#06b6d4,#0ea5e9);display:flex;align-items:center;justify-content:center;font-size:48px;">☁️</div>
+          <div class="gallery-overlay"><p>Cloud Computing Workshop</p></div>
+        </div>
+        <div class="gallery-item reveal" data-category="team">
+          <div style="width:100%;height:100%;background:linear-gradient(135deg,#f87171,#ef4444);display:flex;align-items:center;justify-content:center;font-size:48px;">🤝</div>
+          <div class="gallery-overlay"><p>Team Meeting & Sprint Planning</p></div>
+        </div>
+        <div class="gallery-item reveal" data-category="campus">
+          <div style="width:100%;height:100%;background:linear-gradient(135deg,#8b5cf6,#6366f1);display:flex;align-items:center;justify-content:center;font-size:48px;">🖥️</div>
+          <div class="gallery-overlay"><p>Computer Lab</p></div>
+        </div>
+        <div class="gallery-item reveal" data-category="events">
+          <div style="width:100%;height:100%;background:linear-gradient(135deg,#10b981,#059669);display:flex;align-items:center;justify-content:center;font-size:48px;">🎤</div>
+          <div class="gallery-overlay"><p>Guest Speaker Session</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <h3 class="gradient-text" style="font-size: 1.25rem; font-weight: 800;">DYPCOEI Incubation Centre</h3>
+          <p>Student-run software company at DYPCOEI offering full-stack development, apps, cloud hosting and more with unparalleled value.</p>
+          <div class="footer-social"><a href="#">in</a><a href="#">⌨</a><a href="#">📷</a><a href="#">𝕏</a></div>
+        </div>
+        <div class="footer-column"><h4>Services</h4><ul><li><a href="services.html#web-dev">Web Development</a></li><li><a href="services.html#app-dev">App Development</a></li><li><a href="services.html">UI/UX Design</a></li><li><a href="services.html#cloud">Cloud Hosting</a></li></ul></div>
+        <div class="footer-column"><h4>Company</h4><ul><li><a href="about.html">About Us</a></li><li><a href="team.html">Our Team</a></li><li><a href="gallery.html">Gallery</a></li><li><a href="contact.html">Contact</a></li></ul></div>
+        <div class="footer-column"><h4>Portfolio</h4><ul><li><a href="projects.html">Our Work</a></li><li><a href="projects.html#case-studies">Case Studies</a></li><li><a href="index.html#testimonials">Client Reviews</a></li><li><a href="contact.html">Start Project</a></li></ul></div>
+      </div>
+      <div class="footer-bottom"><p>&copy; 2026 DYPCOEI Incubation Centre. All rights reserved. | Crafted with ❤️ by student developers</p></div>
+    </div>
+  </footer>
+
+  <a href="https://wa.me/919096622683" target="_blank" class="whatsapp-btn" aria-label="Chat on WhatsApp">💬</a>
+  <button class="back-to-top" aria-label="Back to top">↑</button>
+  <script src="js/main.js"></script>
+  <script>
+    // Gallery filter functionality
+    document.addEventListener('DOMContentLoaded', () => {
+      const filterBtns = document.querySelectorAll('.gallery-filter-btn');
+      const items = document.querySelectorAll('.gallery-item');
+
+      filterBtns.forEach(btn => {
+        btn.addEventListener('click', () => {
+          filterBtns.forEach(b => {
+            b.classList.remove('active', 'btn-primary');
+            b.classList.add('btn-secondary');
+          });
+          btn.classList.add('active', 'btn-primary');
+          btn.classList.remove('btn-secondary');
+
+          const filter = btn.getAttribute('data-filter');
+          items.forEach(item => {
+            if (filter === 'all' || item.getAttribute('data-category') === filter) {
+              item.style.display = '';
+              item.style.animation = 'terminalFadeIn 0.4s forwards';
+            } else {
+              item.style.display = 'none';
+            }
+          });
+        });
+      });
+    });
+  </script>
+</body>
+</html>
